@@ -1,0 +1,243 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #26344a;
+  background: #f3f5f9;
+}
+
+body {
+  min-height: 100vh;
+  padding: 40px 18px;
+  background: #f3f5f9;
+  transition: background 0.2s, color 0.2s;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.header h1 {
+  color: #1b335b;
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.header p,
+footer {
+  color: #718096;
+}
+
+.panel {
+  background: white;
+  padding: 30px;
+  border: 1px solid #e0e5ed;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(20, 40, 70, 0.06);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #e0e5ed;
+  margin-bottom: 26px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 13px;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #718096;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.tabs button.active {
+  color: #1b335b;
+  border-bottom-color: #c2922e;
+  font-weight: bold;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #1b335b;
+}
+
+h3 {
+  margin-bottom: 22px;
+  color: #1b335b;
+}
+
+label {
+  display: block;
+  margin: 17px 0 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5dce6;
+  border-radius: 5px;
+  background: white;
+  color: #26344a;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #c2922e;
+  border-color: transparent;
+}
+
+.primary,
+.secondary {
+  padding: 13px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.primary {
+  width: 100%;
+  margin-top: 24px;
+  background: #1b335b;
+  color: white;
+}
+
+.primary:hover {
+  background: #294b7e;
+}
+
+.primary:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.secondary {
+  background: #e9edf4;
+  color: #1b335b;
+}
+
+.account-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.account-heading h2 {
+  margin-bottom: 6px;
+}
+
+.account-heading p {
+  color: #718096;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: normal;
+}
+
+.checkbox-label input {
+  width: auto;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 14px;
+  min-height: 18px;
+}
+
+.success {
+  color: #21834a;
+}
+
+.error {
+  color: #c0392b;
+}
+
+footer {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 13px;
+}
+
+body.dark {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+body.dark .panel {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+body.dark h2,
+body.dark h3,
+body.dark .header h1 {
+  color: #e7c98a;
+}
+
+body.dark input,
+body.dark select {
+  background: #111827;
+  border-color: #4b5563;
+  color: white;
+}
+
+body.dark .tabs {
+  border-color: #374151;
+}
+
+body.dark .tabs button.active {
+  color: #e7c98a;
+}
+
+body.dark .account-heading p,
+body.dark footer,
+body.dark .header p {
+  color: #9ca3af;
+}
+
+body.dark .secondary {
+  background: #374151;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 24px 12px;
+  }
+
+  .panel {
+    padding: 22px 18px;
+  }
+
+  .account-heading {
+    align-items: flex-start;
+  }
+}

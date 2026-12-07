@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Africano | My Account</title>
+  <link rel="stylesheet" href="./spendwise-account-styles.css">
+  <script type="module" src="./spendwise-account-app.js"></script>
+  
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Team Africano</h1>
+      <p>Your money. Your choices.</p>
+    </header>
+
+    <section id="authSection" class="panel">
+      <div class="tabs">
+        <button id="loginTab" class="active">Login</button>
+        <button id="registerTab">Create account</button>
+      </div>
+
+      <form id="authForm">
+        <h2 id="formTitle">Welcome back</h2>
+
+        <label for="username">Username</label>
+        <input id="username" type="text" required minlength="3" autocomplete="username">
+
+        <label for="password">Password</label>
+        <input id="password" type="password" required minlength="6" autocomplete="current-password">
+
+        <button id="authSubmit" class="primary" type="submit">Login</button>
+        <p id="authMessage" class="message"></p>
+      </form>
+    </section>
+
+    <section id="accountSection" class="panel hidden">
+      <div class="account-heading">
+        <div>
+          <h2>My account</h2>
+          <p>Welcome, <strong id="welcomeName"></strong></p>
+        </div>
+        <button id="logoutButton" class="secondary">Logout</button>
+      </div>
+
+      <form id="settingsForm">
+        <h3>Personal settings</h3>
+
+        <label for="displayName">Display name</label>
+        <input id="displayName" type="text" required>
+
+        <label for="currency">Preferred currency</label>
+        <select id="currency">
+          <option value="HUF">Hungarian Forint (HUF)</option>
+          <option value="EUR">Euro (EUR)</option>
+          <option value="GBP">British Pound (GBP)</option>
+          <option value="USD">US Dollar (USD)</option>
+        </select>
+
+        <label for="theme">Appearance</label>
+        <select id="theme">
+          <option value="light">Light mode</option>
+          <option value="dark">Dark mode</option>
+        </select>
+
+        <label for="weekStart">First day of the week</label>
+        <select id="weekStart">
+          <option value="monday">Monday</option>
+          <option value="sunday">Sunday</option>
+        </select>
+
+        <label class="checkbox-label">
+          <input id="reminders" type="checkbox">
+          Enable budget reminders
+        </label>
+
+        <button class="primary" type="submit">Save my settings</button>
+        <p id="settingsMessage" class="message"></p>
+      </form>
+    </section>
+
+    <footer>
+      <p>Team Africano Account Portal</p>
+    </footer>
+  </main>
+</body>
+</html>
